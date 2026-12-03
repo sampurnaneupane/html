@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Task Form</title>
+</head>
+<body>
+
+    <h1>Student Task Form</h1>
+
+
+    <form action="#" method="post">
+
+
+        <fieldset>
+            <legend><strong>Basic Inputs</strong></legend>
+
+            <p>
+                <label for="fullname">Full Name *</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br>
+                <small>Required.</small>
+            </p>
+
+            <p>
+                <label for="password">Password *</label><br>
+                <input type="password" id="password" name="password" placeholder="Enter a secure password" minlength="6" required><br>
+                <small>Required. Use at least 6 characters.</small>
+            </p>
+
+            <p>
+                <label for="email">Email Address *</label><br>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required><br>
+                <small>Enter a valid email address (e.g., example@email.com).</small>
+            </p>
+
+            <p>
+                <label for="age">Age</label><br>
+                <input type="number" id="age" name="age" placeholder="Enter your age"><br>
+                <small>Enter a number (e.g., 15, 20, 30).</small>
+            </p>
+
+            <p>
+                <label for="phone">Phone Number</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="+977 98XXXXXXXX"><br>
+                <small>Enter a valid phone number (e.g., +977 98XXXXXXXX).</small>
+            </p>
+
+            <p>
+                <label for="portfolio">Portfolio URL</label><br>
+                <input type="url" id="portfolio" name="portfolio" placeholder="https://yourwebsite.com"><br>
+                <small>URL must start with https:// (e.g., https://yourwebsite.com).</small>
+            </p>
+        </fieldset>
+
+        <br>
+
+
+        <fieldset>
+            <legend><strong>Advanced Form Elements</strong></legend>
+
+            <p>
+                <label>Gender</label><br>
+                <input type="radio" id="male" name="gender" value="Male" checked>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </p>
+
+            <p>
+                <label>Skills</label><br>
+                <input type="checkbox" id="html" name="skills" value="HTML">
+                <label for="html">HTML</label>
+                <input type="checkbox" id="css" name="skills" value="CSS">
+                <label for="css">CSS</label>
+                <input type="checkbox" id="js" name="skills" value="JavaScript">
+                <label for="js">JavaScript</label><br>
+                <small>You can select one or more skills.</small>
+            </p>
+
+            <p>
+                <label for="course">Course Level</label><br>
+                <select id="course" name="course">
+                    <option value="Beginner" selected>Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="about">About You</label><br>
+                <textarea id="about" name="about" rows="3" cols="40" placeholder="Write a short introduction"></textarea><br>
+                <small>Write 2–4 sentences about yourself (e.g., your interest, goals, etc.).</small>
+            </p>
+
+            <p>
+                <label for="assignment">Upload Assignment</label><br>
+                <input type="file" id="assignment" name="assignment"><br>
+                <small>Upload your assignment file (e.g., .html, .pdf, .zip).</small>
+            </p>
+
+            <p>
+                <label>Hidden Input</label><br>
+                <code>Hidden input: assignment_id = HTML-D4D5</code>
+                <input type="hidden" name="assignment_id" value="HTML-D4D5"><br>
+                <small>This value is sent with the form using a hidden input.</small>
+            </p>
+
+            <p>
+                <label for="submission_date">Date of Submission</label><br>
+                <input type="date" id="submission_date" name="submission_date">
+            </p>
+
+            <p>
+                <label for="satisfaction">Satisfaction Level</label><br>
+                <input type="range" id="satisfaction" name="satisfaction" min="1" max="10" value="7">
+                <span id="rangeValue">7 / 10</span><br>
+                <small>Rate your satisfaction from 1 (lowest) to 10 (highest).</small>
+            </p>
+
+            <p>
+                <label for="theme_color">Favorite Theme Color</label><br>
+                <input type="color" id="theme_color" name="theme_color" value="#6b3ce9">
+                <small>(Choose a color you like for a website theme.)</small>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Form Buttons</strong></legend>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            <button type="button">Button</button>
+        </fieldset>
+
+    </form>
+
+
+    <script>
+        const slider = document.getElementById("satisfaction");
+        const output = document.getElementById("rangeValue");
+
+        slider.oninput = function() {
+            output.textContent = this.value + " / 10";
+        };
+    </script>
+
+</body>
+</html>
